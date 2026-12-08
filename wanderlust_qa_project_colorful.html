@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wanderlust | Colorful Complete QA Project Report</title>
+<style>
+:root{--navy:#18213b;--ink:#202a44;--muted:#6b7590;--bg:#f4f6fb;--line:#e6eaf2;--purple:#7057e8;--blue:#4f83f1;--teal:#1da99a;--orange:#f2a44a;--red:#e96a76;--green:#2fa77b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);font:14px/1.5 Inter,Segoe UI,Arial,sans-serif;color:var(--ink)}
+.layout{display:grid;grid-template-columns:245px 1fr;min-height:100vh}.sidebar{background:var(--navy);color:#fff;padding:25px 16px;position:sticky;top:0;height:100vh;overflow:auto}.brand{display:flex;align-items:center;gap:12px;padding:0 10px 25px;border-bottom:1px solid #ffffff20}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#9a83ff,#4a8ef5);display:grid;place-items:center;font-size:22px}.brand strong{display:block;font-size:17px}.brand small{color:#b9c2dc}.navtitle{font-size:10px;letter-spacing:1.6px;color:#8491b2;margin:24px 12px 8px}.nav a{display:flex;align-items:center;gap:12px;color:#c9d0e4;text-decoration:none;padding:11px 12px;border-radius:10px;margin:3px 0}.nav a:hover,.nav a.active{background:#ffffff16;color:white}.nav a span{width:20px;text-align:center}.side-note{margin:30px 6px 0;padding:14px;background:#ffffff10;border:1px solid #ffffff16;border-radius:12px;color:#cbd3e8;font-size:12px}.main{min-width:0;padding:28px clamp(18px,3vw,44px) 50px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:25px}.eyebrow{color:var(--purple);font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}.topbar h1{font-size:27px;margin:3px 0 0;letter-spacing:-.7px}.topright{display:flex;align-items:center;gap:10px}.pill{padding:8px 12px;border-radius:20px;background:#fff;border:1px solid var(--line);font-size:12px;color:var(--muted)}.profile{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#e5e0ff;color:#6049d5;font-weight:800}.hero{background:linear-gradient(115deg,#5b4bdc,#8873f5 58%,#67a9f8);border-radius:20px;color:#fff;padding:28px;display:flex;justify-content:space-between;gap:20px;align-items:center;box-shadow:0 12px 28px #6554dc22}.hero h2{font-size:25px;margin:5px 0 8px}.hero p{max-width:650px;margin:0;color:#f0efff}.hero .tag{font-size:11px;letter-spacing:1px;text-transform:uppercase;font-weight:800;color:#e3ddff}.hero-art{font-size:66px;opacity:.9;padding:0 16px}.section{margin-top:30px;scroll-margin-top:22px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:14px}.section-head h2{font-size:19px;margin:0}.section-head p{margin:4px 0 0;color:var(--muted);font-size:12px}.grid{display:grid;gap:15px}.stats{grid-template-columns:repeat(4,minmax(0,1fr))}.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:19px;box-shadow:0 3px 12px #1e2a4810}.stat-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}.stat-icon{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#f0edff;color:var(--purple);font-size:17px}.stat-value{font-size:27px;font-weight:800;letter-spacing:-.7px;margin:10px 0 2px}.stat-foot{font-size:11px;color:var(--muted)}.two{grid-template-columns:1.2fr 1fr}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.panel-title{font-weight:750;margin:0 0 16px}.barrow{display:grid;grid-template-columns:115px 1fr 35px;align-items:center;gap:10px;margin:14px 0;font-size:12px}.track{height:9px;background:#edf0f7;border-radius:20px;overflow:hidden}.fill{height:100%;border-radius:20px}.legend{display:flex;flex-wrap:wrap;gap:12px;color:var(--muted);font-size:11px;margin-top:15px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}.donut-wrap{display:flex;align-items:center;gap:24px}.donut{width:145px;height:145px;border-radius:50%;background:conic-gradient(#2fa77b 0 62%,#f2a44a 62% 83%,#e96a76 83% 94%,#a2a9bc 94% 100%);display:grid;place-items:center;flex-shrink:0}.donut:after{content:"500\\A cases";white-space:pre;text-align:center;background:white;width:95px;height:95px;border-radius:50%;display:grid;place-content:center;font-weight:800;font-size:18px}.donut-legend{display:grid;gap:10px;font-size:12px}.donut-legend span{color:var(--muted);float:right;margin-left:20px}.callout{background:#fff9ed;border:1px solid #f5dfb5;color:#80591e;border-radius:12px;padding:12px 15px;font-size:12px;margin-top:14px}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:13px;background:white}table{border-collapse:collapse;width:100%;min-width:700px;font-size:12px}th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line)}th{background:#f8f9fc;color:#78819a;font-size:10px;text-transform:uppercase;letter-spacing:.7px}tr:last-child td{border-bottom:0}.status{display:inline-block;padding:4px 9px;border-radius:15px;font-size:10px;font-weight:750}.pass{background:#e4f7ef;color:#21815d}.fail{background:#ffeaec;color:#bd4754}.blocked{background:#fff2dd;color:#a36c18}.pending{background:#eef0f6;color:#6c7590}.taglist{display:flex;flex-wrap:wrap;gap:7px}.tagchip{background:#f1efff;color:#6652c7;border-radius:7px;padding:5px 9px;font-size:11px}.module{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:15px 0}.module strong{font-size:13px}.module small{display:block;color:var(--muted);font-size:11px}.module .track{width:160px}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.step{border:1px solid var(--line);border-radius:12px;padding:14px;background:#fff}.step b{display:block;font-size:12px;margin:7px 0 4px}.step p{font-size:11px;color:var(--muted);margin:0}.stepnum{width:26px;height:26px;border-radius:8px;background:#eeeaff;color:#6853d9;display:grid;place-items:center;font-weight:800}.issue{border-left:3px solid var(--red);padding:10px 12px;background:#fff8f8;border-radius:0 10px 10px 0;margin:10px 0}.issue b{font-size:12px}.issue p{font-size:11px;color:var(--muted);margin:4px 0}.issue .status{margin-top:4px}.tool{display:flex;align-items:center;gap:11px;padding:11px 0;border-bottom:1px solid var(--line)}.tool:last-child{border:0}.toolicon{width:36px;height:36px;border-radius:10px;background:#f0edff;display:grid;place-items:center;color:#6652d4;font-weight:800}.tool strong{font-size:12px}.tool small{display:block;color:var(--muted);font-size:11px}.filterbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}.filterbar input,.filterbar select{border:1px solid var(--line);border-radius:9px;background:#fff;padding:10px 12px;color:var(--ink);font:inherit;font-size:12px}.filterbar input{min-width:220px;flex:1}.btn{border:0;border-radius:9px;background:var(--purple);color:white;padding:10px 14px;font-weight:700;font-size:12px;cursor:pointer}.footer{color:#8a92a8;font-size:11px;text-align:center;margin-top:30px}.muted{color:var(--muted)}.small{font-size:12px}@media(max-width:1050px){.layout{grid-template-columns:205px 1fr}.stats{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.three{grid-template-columns:1fr 1fr}.hero-art{display:none}}@media(max-width:700px){.layout{display:block}.sidebar{position:relative;height:auto;padding:14px}.brand{padding-bottom:12px}.nav{display:flex;overflow:auto;gap:5px}.navtitle,.side-note{display:none}.nav a{white-space:nowrap;padding:9px}.main{padding:18px 13px 35px}.topbar h1{font-size:22px}.topright .pill{display:none}.stats,.three,.steps{grid-template-columns:1fr 1fr}.hero{padding:20px}.hero h2{font-size:21px}.donut-wrap{flex-wrap:wrap}.section-head{align-items:start;flex-direction:column}}
+
+/* Expanded project chapters */
+.chapter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.chapter-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:19px;box-shadow:0 3px 12px #1e2a4810}
+.chapter-card h3{margin:0 0 10px;font-size:15px}
+.chapter-card p,.chapter-card li{font-size:12px;color:var(--muted)}
+.chapter-card ul{padding-left:18px;margin:8px 0}
+.kpi-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kpi{background:#f8f9fd;border:1px solid var(--line);border-radius:11px;padding:13px}
+.kpi b{display:block;font-size:20px;margin-bottom:2px}
+.kpi span{font-size:11px;color:var(--muted)}
+.callout-blue{background:#eff5ff;border:1px solid #d7e5ff;color:#365b91;border-radius:12px;padding:12px 15px;font-size:12px;margin-top:14px}
+.matrix{overflow:auto}
+.matrix table{min-width:620px}
+.priority{font-weight:800}
+.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}
+.timeline .step{position:relative}
+.checklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.checkitem{background:#f8f9fc;border:1px solid var(--line);padding:10px 12px;border-radius:9px;font-size:12px}
+.checkitem b{color:var(--green);margin-right:6px}
+.page-label{display:inline-block;background:#f0edff;color:#6652c7;padding:4px 8px;border-radius:6px;font-size:10px;font-weight:800;letter-spacing:.6px;margin-bottom:8px}
+@media(max-width:1050px){.chapter-grid{grid-template-columns:1fr}.kpi-row{grid-template-columns:repeat(2,1fr)}.timeline{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.checklist{grid-template-columns:1fr}.kpi-row{grid-template-columns:1fr 1fr}}
+
+
+/* Colorful expanded-report theme */
+:root{
+ --navy:#172044;--ink:#202a44;--muted:#687493;--bg:#f2f4ff;--line:#e3e7f5;
+ --purple:#7455e8;--blue:#4288f5;--teal:#13a99a;--orange:#f39b42;--red:#e86683;--green:#22a77a
+}
+body{background:linear-gradient(135deg,#f3f4ff 0%,#f7faff 42%,#fff5f2 100%)}
+.sidebar{background:linear-gradient(180deg,#172044 0%,#29245e 58%,#193c69 100%)}
+.logo{background:linear-gradient(135deg,#ff8ac5,#8c75ff 55%,#45b8ee);box-shadow:0 7px 18px #7e65ef55}
+.hero{background:linear-gradient(115deg,#5c43d7 0%,#8657df 42%,#397fe8 75%,#18a9b2 100%);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:280px;height:280px;border:1px solid #ffffff30;border-radius:50%;right:70px;top:-150px;box-shadow:0 0 0 28px #ffffff0b,0 0 0 58px #ffffff08}
+.card,.chapter-card{box-shadow:0 7px 22px #34406b12;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover,.chapter-card:hover{transform:translateY(-2px);box-shadow:0 12px 28px #34406b1c}
+.section-head h2{background:linear-gradient(90deg,#5540c7,#2589bd);-webkit-background-clip:text;background-clip:text;color:transparent}
+.section-head{border-bottom:1px solid #dfe4f5;padding-bottom:10px}
+.stat-icon{background:linear-gradient(135deg,#eee9ff,#e6f3ff);color:#6551d2}
+.stats .card:nth-child(1){border-top:4px solid #8062ec}
+.stats .card:nth-child(2){border-top:4px solid #20ad88}
+.stats .card:nth-child(3){border-top:4px solid #ec7184}
+.stats .card:nth-child(4){border-top:4px solid #f0a344}
+.chapter-card:nth-child(4n+1){background:linear-gradient(145deg,#fff,#f6f3ff)}
+.chapter-card:nth-child(4n+2){background:linear-gradient(145deg,#fff,#f0f8ff)}
+.chapter-card:nth-child(4n+3){background:linear-gradient(145deg,#fff,#effbf8)}
+.chapter-card:nth-child(4n){background:linear-gradient(145deg,#fff,#fff6ed)}
+.page-label{background:linear-gradient(90deg,#eee8ff,#e4f4ff);color:#6049c6}
+.kpi:nth-child(4n+1){border-left:4px solid #8062ec}
+.kpi:nth-child(4n+2){border-left:4px solid #2699e2}
+.kpi:nth-child(4n+3){border-left:4px solid #20ad88}
+.kpi:nth-child(4n){border-left:4px solid #f0a344}
+.stepnum{background:linear-gradient(135deg,#e9e3ff,#dff3ff);color:#624ccf}
+.btn{background:linear-gradient(100deg,#7052e4,#4288f5);box-shadow:0 5px 12px #7052e433}
+.btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
+th{background:linear-gradient(90deg,#f1efff,#edf6ff);color:#5c6480}
+.status.pass{background:#dff8ed;color:#137653}
+.status.fail{background:#ffe5eb;color:#b83e5a}
+.status.blocked{background:#fff0d8;color:#986015}
+.status.pending{background:#e9edfa;color:#58658b}
+.tagchip{background:linear-gradient(100deg,#eeeaff,#e8f5ff);color:#5e50b7}
+.callout{background:linear-gradient(100deg,#fff7e8,#fff1e8);border-color:#f3d8ae}
+.callout-blue{background:linear-gradient(100deg,#edf3ff,#e9f8ff);border-color:#d4e5ff}
+.issue{background:linear-gradient(100deg,#fff7f8,#fff)}
+@media(prefers-reduced-motion:reduce){.card,.chapter-card,.btn{transition:none}}
+
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+ <div class="brand"><div class="logo">✦</div><div><strong>Wanderlust</strong><small>QA Project Dashboard</small></div></div>
+ <div class="navtitle">PROJECT MENU</div>
+ <nav class="nav">
+  <a class="active" href="#overview"><span>▦</span> Overview</a>
+  <a href="#project"><span>◈</span> Project details</a>
+  <a href="#coverage"><span>▤</span> Test coverage</a>
+  <a href="#execution"><span>◷</span> Test execution</a>
+  <a href="#cases"><span>☷</span> Test case library</a>
+  <a href="#defects"><span>⚑</span> Defect log</a>
+  <a href="#environment"><span>⚙</span> Test environment</a>
+  <a href="#team"><span>♧</span> Team & conclusion</a>
+ </nav>
+ <div class="side-note"><b>Project note</b><br>This is a presentation/demo dashboard. All counts and statuses shown are illustrative sample data, not verified execution results.</div>
+</aside>
+<main class="main">
+<header class="topbar"><div><div class="eyebrow">Software testing project</div><h1>Wanderlust QA Dashboard</h1></div><div class="topright"><div class="pill">● Demo data</div><div class="profile">WS</div></div></header>
+<section class="hero" id="overview"><div><div class="tag">Accommodation booking web application</div><h2>Quality overview</h2><p>A sample QA workspace for organizing test coverage, execution summaries, defects, and project documentation for Wanderlust.</p></div><div class="hero-art">✈</div></section>
+<section class="section"><div class="grid stats">
+ <div class="card"><div class="stat-top">Test cases <div class="stat-icon">☷</div></div><div class="stat-value">500</div><div class="stat-foot">Illustrative test case library</div></div>
+ <div class="card"><div class="stat-top">Sample passed <div class="stat-icon">✓</div></div><div class="stat-value">310</div><div class="stat-foot">62% of demo records</div></div>
+ <div class="card"><div class="stat-top">Sample failed <div class="stat-icon">!</div></div><div class="stat-value">55</div><div class="stat-foot">11% of demo records</div></div>
+ <div class="card"><div class="stat-top">Sample defects <div class="stat-icon">⚑</div></div><div class="stat-value">18</div><div class="stat-foot">Example defect entries</div></div>
+</div></section>
+<section class="section" id="project"><div class="section-head"><div><h2>Project details</h2><p>Purpose, scope and the main user journey under test.</p></div></div>
+<div class="grid two">
+ <div class="card"><h3 class="panel-title">Project summary</h3><p class="small">Wanderlust is presented as an accommodation booking application where users can explore stays, view property details, and submit booking requests. The QA project focuses on validating key user flows, interface behavior, data handling, and error scenarios.</p><div class="taglist"><span class="tagchip">Web application</span><span class="tagchip">Manual testing</span><span class="tagchip">API testing</span><span class="tagchip">Database checks</span><span class="tagchip">Automation scope</span></div></div>
+ <div class="card"><h3 class="panel-title">Testing objectives</h3><ul class="small"><li>Check core booking and search workflows.</li><li>Verify required fields, validations, and error messages.</li><li>Confirm expected behavior across supported browsers and screen sizes.</li><li>Document defects clearly with steps, expected result, and actual result.</li><li>Provide a structured sample test report for review.</li></ul></div>
+</div></section>
+<section class="section" id="coverage"><div class="section-head"><div><h2>Test coverage</h2><p>Illustrative distribution of planned test cases by module.</p></div></div>
+<div class="grid two">
+ <div class="card"><h3 class="panel-title">Module coverage</h3>
+  <div class="module"><div><strong>Authentication</strong><small>Login, registration, validation</small></div><div class="track"><div class="fill" style="width:78%;background:#7057e8"></div></div><b>78%</b></div>
+  <div class="module"><div><strong>Search & filters</strong><small>Destination, dates, guests</small></div><div class="track"><div class="fill" style="width:86%;background:#4f83f1"></div></div><b>86%</b></div>
+  <div class="module"><div><strong>Property details</strong><small>Photos, amenities, pricing</small></div><div class="track"><div class="fill" style="width:72%;background:#1da99a"></div></div><b>72%</b></div>
+  <div class="module"><div><strong>Booking flow</strong><small>Guest details, confirmation</small></div><div class="track"><div class="fill" style="width:64%;background:#f2a44a"></div></div><b>64%</b></div>
+  <div class="module"><div><strong>Profile & history</strong><small>Account details, booking history</small></div><div class="track"><div class="fill" style="width:58%;background:#e96a76"></div></div><b>58%</b></div>
+ </div>
+ <div class="card"><h3 class="panel-title">Sample execution mix</h3><div class="donut-wrap"><div class="donut"></div><div class="donut-legend"><div><i class="dot" style="background:#2fa77b"></i>Passed <span>310 · 62%</span></div><div><i class="dot" style="background:#f2a44a"></i>Pending <span>105 · 21%</span></div><div><i class="dot" style="background:#e96a76"></i>Failed <span>55 · 11%</span></div><div><i class="dot" style="background:#a2a9bc"></i>Blocked <span>30 · 6%</span></div></div></div><div class="callout">Illustrative figures only. Replace with actual test execution data before submitting as a final project report.</div></div>
+</div></section>
+<section class="section" id="execution"><div class="section-head"><div><h2>Test execution</h2><p>Example run summary and high-level test process.</p></div></div>
+<div class="grid two">
+ <div class="card"><h3 class="panel-title">Execution by test type</h3>
+  <div class="barrow"><span>Functional</span><div class="track"><div class="fill" style="width:82%;background:#7057e8"></div></div><b>82%</b></div>
+  <div class="barrow"><span>UI / usability</span><div class="track"><div class="fill" style="width:74%;background:#4f83f1"></div></div><b>74%</b></div>
+  <div class="barrow"><span>API</span><div class="track"><div class="fill" style="width:68%;background:#1da99a"></div></div><b>68%</b></div>
+  <div class="barrow"><span>Database</span><div class="track"><div class="fill" style="width:57%;background:#f2a44a"></div></div><b>57%</b></div>
+  <div class="barrow"><span>Compatibility</span><div class="track"><div class="fill" style="width:61%;background:#e96a76"></div></div><b>61%</b></div>
+ </div>
+ <div class="card"><h3 class="panel-title">Testing workflow</h3><div class="steps" style="grid-template-columns:1fr 1fr"><div class="step"><div class="stepnum">1</div><b>Analyze</b><p>Review requirements and user journeys.</p></div><div class="step"><div class="stepnum">2</div><b>Design</b><p>Prepare scenarios and test cases.</p></div><div class="step"><div class="stepnum">3</div><b>Execute</b><p>Run checks and record evidence.</p></div><div class="step"><div class="stepnum">4</div><b>Report</b><p>Log defects and summarize results.</p></div></div></div>
+</div></section>
+<section class="section" id="cases"><div class="section-head"><div><h2>Test case library</h2><p>Search and filter the sample test case records.</p></div><button class="btn" id="exportBtn">Export visible CSV</button></div>
+<div class="filterbar"><input id="search" placeholder="Search ID, module, scenario…"><select id="moduleFilter"><option value="">All modules</option><option>Authentication</option><option>Search & Filters</option><option>Property Details</option><option>Booking</option><option>Profile</option></select><select id="statusFilter"><option value="">All statuses</option><option>Passed</option><option>Failed</option><option>Pending</option><option>Blocked</option></select></div>
+<div class="table-wrap"><table id="caseTable"><thead><tr><th>Case ID</th><th>Module</th><th>Scenario</th><th>Priority</th><th>Sample status</th></tr></thead><tbody></tbody></table></div>
+<p class="muted small" id="caseCount" style="margin:10px 2px">Showing sample cases</p>
+</section>
+<section class="section" id="defects"><div class="section-head"><div><h2>Defect log</h2><p>Example defect reports with severity and current sample state.</p></div></div>
+<div class="grid two"><div class="card"><h3 class="panel-title">Sample defect records</h3>
+ <div class="issue"><b>BUG-001 · Booking form accepts invalid email</b><p>Module: Booking · Severity: Major · Steps and evidence should be attached in a real report.</p><span class="status fail">Open · Sample</span></div>
+ <div class="issue"><b>BUG-002 · Search filter not retained after refresh</b><p>Module: Search & Filters · Severity: Minor · Reproducibility: example record.</p><span class="status blocked">In review · Sample</span></div>
+ <div class="issue"><b>BUG-003 · Required field message is unclear</b><p>Module: Authentication · Severity: Minor · Suggested improvement to validation copy.</p><span class="status pending">New · Sample</span></div>
+ </div><div class="card"><h3 class="panel-title">Defect lifecycle</h3><div class="steps" style="grid-template-columns:1fr 1fr"><div class="step"><div class="stepnum">1</div><b>New</b><p>Tester records steps, evidence, and impact.</p></div><div class="step"><div class="stepnum">2</div><b>Triaged</b><p>Team confirms severity and priority.</p></div><div class="step"><div class="stepnum">3</div><b>Fixed</b><p>Developer resolves the reported issue.</p></div><div class="step"><div class="stepnum">4</div><b>Retest</b><p>Tester verifies fix and regression risk.</p></div></div></div></div>
+</section>
+<section class="section" id="environment"><div class="section-head"><div><h2>Test environment & tools</h2><p>Suggested environment matrix for the project report.</p></div></div>
+<div class="grid two">
+ <div class="card"><h3 class="panel-title">Environment checklist</h3><table><thead><tr><th>Area</th><th>Example setup</th><th>Purpose</th></tr></thead><tbody><tr><td>Browser</td><td>Chrome, Firefox</td><td>Compatibility checks</td></tr><tr><td>Viewport</td><td>Desktop, tablet, mobile</td><td>Responsive layout</td></tr><tr><td>API client</td><td>Postman</td><td>Request/response checks</td></tr><tr><td>Database</td><td>MongoDB / sample data</td><td>Data consistency checks</td></tr></tbody></table><p class="muted small">Update these entries to match the environment actually used by your team.</p></div>
+ <div class="card"><h3 class="panel-title">Tools in scope</h3>
+  <div class="tool"><div class="toolicon">✓</div><div><strong>Manual testing</strong><small>Scenario-based checks and exploratory testing</small></div></div>
+  <div class="tool"><div class="toolicon">API</div><div><strong>Postman</strong><small>API requests, response codes, and validation</small></div></div>
+  <div class="tool"><div class="toolicon">DB</div><div><strong>MongoDB</strong><small>Sample data and persistence verification</small></div></div>
+  <div class="tool"><div class="toolicon">PW</div><div><strong>Playwright</strong><small>Automation scope for repeatable browser checks</small></div></div>
+ </div>
+</div></section>
+<section class="section" id="team"><div class="section-head"><div><h2>Team & conclusion</h2><p>Project presentation details and next steps.</p></div></div>
+<div class="grid two">
+ <div class="card"><h3 class="panel-title">Project team</h3><div class="tool"><div class="profile">NS</div><div><strong>Nitin Shukla</strong><small>Team member</small></div></div><div class="tool"><div class="profile">NS</div><div><strong>Nitin Singh</strong><small>Team member</small></div></div><div class="tool"><div class="profile">AS</div><div><strong>Abhishek Soni</strong><small>Team member</small></div></div><div class="tool"><div class="profile">NP</div><div><strong>Nikhil Pandey</strong><small>Team member</small></div></div></div>
+ <div class="card"><h3 class="panel-title">Conclusion & next steps</h3><p class="small">This dashboard demonstrates how a QA team can organize test cases, summarize execution, and track defects for an accommodation booking application.</p><ul class="small"><li>Replace sample metrics with actual results.</li><li>Attach screenshots or evidence for executed cases.</li><li>Record environment, build version, and test dates.</li><li>Retest fixed defects and complete regression checks.</li></ul><div class="callout">This page is a demo artifact for project presentation; it does not certify that the application has been tested.</div></div>
+</div></section>
+
+<section class="section" id="requirements">
+ <div class="section-head"><div><span class="page-label">ADDED CHAPTER 01</span><h2>Requirements analysis & project scope</h2><p>Functional boundaries, business rules, assumptions, and acceptance criteria for the sample booking platform.</p></div></div>
+ <div class="kpi-row">
+  <div class="kpi"><b>6</b><span>Core functional areas</span></div><div class="kpi"><b>4</b><span>User journey stages</span></div><div class="kpi"><b>3</b><span>Primary user roles</span></div><div class="kpi"><b>2</b><span>Major integration groups</span></div>
+ </div>
+ <div class="chapter-grid" style="margin-top:15px">
+  <div class="chapter-card"><h3>Business overview</h3><p>Wanderlust is treated as a sample accommodation discovery and reservation web application. A visitor can search destinations, compare properties, inspect room information, enter guest details, and submit a booking request. Registered users can manage profile information and review previous reservations.</p><p><b>Primary business goal:</b> make the discovery-to-booking journey understandable, reliable, and consistent across supported devices.</p></div>
+  <div class="chapter-card"><h3>In-scope functionality</h3><ul><li>Account registration, login, logout, and session handling.</li><li>Destination search, date selection, guest count, and filters.</li><li>Property details, image gallery, amenities, availability, and price summary.</li><li>Booking form validation and confirmation state.</li><li>Profile updates and booking-history display.</li><li>Input validation, error handling, accessibility, and responsive layout checks.</li></ul></div>
+  <div class="chapter-card"><h3>Out of scope / assumptions</h3><ul><li>Live payment settlement and bank reconciliation are not represented by this demo.</li><li>Real inventory, supplier contracts, and live hotel integrations are assumed to be external dependencies.</li><li>Production identity verification and legal compliance certification are not claimed.</li><li>All sample users, bookings, defects, and metrics are fictional demonstration data.</li></ul></div>
+  <div class="chapter-card"><h3>Acceptance criteria</h3><ul><li>A valid user can complete the defined booking journey without unexplained errors.</li><li>Invalid or missing input is rejected with a clear field-level message.</li><li>Displayed totals are consistent across property, booking review, and confirmation views.</li><li>Users cannot view another user's private profile or booking information.</li><li>Critical pages remain usable at desktop, tablet, and mobile widths.</li></ul></div>
+ </div>
+ <div class="card" style="margin-top:15px"><h3 class="panel-title">Requirement traceability sample</h3><div class="table-wrap"><table><thead><tr><th>Requirement ID</th><th>Requirement</th><th>Priority</th><th>Verification method</th><th>Mapped test area</th></tr></thead><tbody>
+ <tr><td>REQ-01</td><td>User can register with valid details</td><td class="priority">High</td><td>Positive / negative functional test</td><td>Authentication</td></tr>
+ <tr><td>REQ-02</td><td>User can search by destination and dates</td><td class="priority">High</td><td>Functional + boundary test</td><td>Search & filters</td></tr>
+ <tr><td>REQ-03</td><td>Property page shows accurate stay information</td><td class="priority">High</td><td>UI + data consistency</td><td>Property details</td></tr>
+ <tr><td>REQ-04</td><td>Booking form validates guest information</td><td class="priority">High</td><td>Positive / negative / API test</td><td>Booking</td></tr>
+ <tr><td>REQ-05</td><td>Users can view only their own booking history</td><td class="priority">High</td><td>Authorization test</td><td>Profile & security</td></tr>
+ <tr><td>REQ-06</td><td>Layout adapts to supported viewports</td><td>Medium</td><td>Responsive / compatibility test</td><td>UI</td></tr>
+ </tbody></table></div></div>
+</section>
+
+<section class="section" id="strategy">
+ <div class="section-head"><div><span class="page-label">ADDED CHAPTER 02</span><h2>QA strategy & test methodology</h2><p>How testing is planned, prioritized, executed, reviewed, and reported.</p></div></div>
+ <div class="chapter-grid">
+  <div class="chapter-card"><h3>Testing levels</h3><ul><li><b>Unit testing:</b> individual validation rules and utility functions, owned primarily by developers.</li><li><b>Integration testing:</b> interactions between UI, application services, APIs, and persistence layer.</li><li><b>System testing:</b> end-to-end user journeys in a representative environment.</li><li><b>Acceptance testing:</b> confirmation that key business expectations are met.</li></ul></div>
+  <div class="chapter-card"><h3>Testing types</h3><ul><li>Functional and regression testing.</li><li>Smoke and sanity testing after a new build.</li><li>UI, usability, and responsive testing.</li><li>API contract, negative, and boundary testing.</li><li>Basic security, accessibility, and performance checks.</li></ul></div>
+  <div class="chapter-card"><h3>Risk-based prioritization</h3><p>Test execution should begin with high-impact workflows and areas where failure can cause booking loss, incorrect charges, privacy exposure, or data corruption.</p><div class="module"><div><strong>Critical path</strong><small>Login → Search → Property → Booking</small></div><b>Highest</b></div><div class="module"><div><strong>Account management</strong><small>Profile and booking history</small></div><b>High</b></div><div class="module"><div><strong>Visual refinements</strong><small>Spacing, icons, minor copy</small></div><b>Normal</b></div></div>
+  <div class="chapter-card"><h3>Entry and exit criteria</h3><p><b>Entry:</b> approved requirements, testable build, stable environment, available test data, and reviewed test cases.</p><p><b>Exit:</b> planned critical tests executed, no unresolved blocker/critical defect, high-severity defects assessed, regression completed, and results documented with known limitations.</p></div>
+ </div>
+ <div class="card" style="margin-top:15px"><h3 class="panel-title">Recommended test cycle</h3><div class="timeline">
+  <div class="step"><div class="stepnum">1</div><b>Planning</b><p>Confirm scope, risks, roles, schedule, and deliverables.</p></div>
+  <div class="step"><div class="stepnum">2</div><b>Preparation</b><p>Review requirements, design cases, and prepare data.</p></div>
+  <div class="step"><div class="stepnum">3</div><b>Build validation</b><p>Run smoke checks and verify environment stability.</p></div>
+  <div class="step"><div class="stepnum">4</div><b>Execution</b><p>Run functional, integration, and regression suites.</p></div>
+  <div class="step"><div class="stepnum">5</div><b>Closure</b><p>Retest fixes, summarize risks, and publish report.</p></div>
+ </div></div>
+ <div class="callout-blue">Methodology note: the dashboard describes a recommended QA approach. It does not indicate that these activities have been performed on a live production system.</div>
+</section>
+
+<section class="section" id="scenarios">
+ <div class="section-head"><div><span class="page-label">ADDED CHAPTER 03</span><h2>Detailed test scenarios & sample cases</h2><p>Expanded positive, negative, boundary, and exploratory scenarios for key workflows.</p></div></div>
+ <div class="card"><h3 class="panel-title">Authentication and booking scenario catalogue</h3><div class="table-wrap"><table><thead><tr><th>Scenario ID</th><th>Module</th><th>Test condition</th><th>Expected result</th><th>Type</th><th>Priority</th></tr></thead><tbody>
+ <tr><td>TS-AUTH-01</td><td>Registration</td><td>Submit all valid mandatory fields</td><td>Account is created and success feedback is displayed</td><td>Positive</td><td>High</td></tr>
+ <tr><td>TS-AUTH-02</td><td>Registration</td><td>Submit malformed email address</td><td>Submission is blocked and email guidance is shown</td><td>Negative</td><td>High</td></tr>
+ <tr><td>TS-AUTH-03</td><td>Login</td><td>Enter valid username with incorrect password</td><td>Access is denied without exposing sensitive details</td><td>Negative</td><td>High</td></tr>
+ <tr><td>TS-SEARCH-01</td><td>Search</td><td>Search a destination with valid future dates</td><td>Matching properties and selected criteria are displayed</td><td>Positive</td><td>High</td></tr>
+ <tr><td>TS-SEARCH-02</td><td>Search</td><td>Check-out date is earlier than check-in</td><td>Search is prevented with a clear validation message</td><td>Boundary</td><td>High</td></tr>
+ <tr><td>TS-PROP-01</td><td>Property</td><td>Open a property with complete listing data</td><td>Images, amenities, policies, and price are visible</td><td>Positive</td><td>Medium</td></tr>
+ <tr><td>TS-BOOK-01</td><td>Booking</td><td>Submit valid guest and stay details</td><td>Booking request is accepted and reference is displayed</td><td>Positive</td><td>High</td></tr>
+ <tr><td>TS-BOOK-02</td><td>Booking</td><td>Leave a mandatory guest field empty</td><td>Field-level validation appears; request is not submitted</td><td>Negative</td><td>High</td></tr>
+ <tr><td>TS-BOOK-03</td><td>Booking</td><td>Property becomes unavailable before confirmation</td><td>User is informed and is not shown a false confirmation</td><td>Negative</td><td>High</td></tr>
+ <tr><td>TS-PROF-01</td><td>Profile</td><td>Update profile with supported values</td><td>Saved values appear after reload</td><td>Regression</td><td>Medium</td></tr>
+ </tbody></table></div></div>
+ <div class="chapter-grid" style="margin-top:15px">
+  <div class="chapter-card"><h3>Sample detailed test case — booking validation</h3><p><b>Test ID:</b> TC-BOOK-021<br><b>Precondition:</b> User is signed in and a property is available.<br><b>Test data:</b> Valid name, invalid email, valid phone, selected dates.</p><ol class="small"><li>Open the property details page.</li><li>Select dates and guest count.</li><li>Continue to the booking form.</li><li>Enter an invalid email and complete other required fields.</li><li>Submit the form.</li></ol><p><b>Expected:</b> The form rejects the email, highlights the field, explains the accepted format, and does not create a booking.</p></div>
+  <div class="chapter-card"><h3>Evidence to capture</h3><ul><li>Build number, environment, browser, and viewport.</li><li>Test case ID and execution timestamp.</li><li>Screenshot or recording of the relevant state.</li><li>Request/response details for API-related failures, with secrets removed.</li><li>Actual result, expected result, and reproducibility notes.</li></ul><p>Evidence should avoid personal data, access tokens, and payment credentials.</p></div>
+ </div>
+</section>
+
+<section class="section" id="api">
+ <div class="section-head"><div><span class="page-label">ADDED CHAPTER 04</span><h2>API testing & database validation</h2><p>Example service contracts, response checks, data integrity, and integration coverage.</p></div></div>
+ <div class="chapter-grid">
+  <div class="chapter-card"><h3>API areas in scope</h3><ul><li>Authentication endpoints: registration, login, logout, token/session handling.</li><li>Search endpoints: destination, date range, guest count, filters, pagination.</li><li>Property endpoints: listing details, amenities, images, availability.</li><li>Booking endpoints: create request, retrieve booking, cancel request where supported.</li><li>Profile endpoints: read and update authenticated user information.</li></ul></div>
+  <div class="chapter-card"><h3>Common API assertions</h3><ul><li>Correct HTTP status code for success and failure paths.</li><li>Response schema, required fields, and data types are consistent.</li><li>Response time is within the agreed test threshold.</li><li>Invalid input returns a safe, understandable error response.</li><li>Unauthorized requests cannot access protected resources.</li><li>Repeated requests do not create unintended duplicate bookings.</li></ul></div>
+ </div>
+ <div class="card" style="margin-top:15px"><h3 class="panel-title">Illustrative endpoint test matrix</h3><div class="table-wrap"><table><thead><tr><th>Endpoint (example)</th><th>Method</th><th>Positive check</th><th>Negative check</th><th>Data verification</th></tr></thead><tbody>
+ <tr><td>/api/auth/login</td><td>POST</td><td>Valid credentials return session response</td><td>Wrong password returns access denied</td><td>Session is associated with correct user</td></tr>
+ <tr><td>/api/properties</td><td>GET</td><td>Valid filters return matching results</td><td>Invalid date range is rejected</td><td>Availability and price fields are consistent</td></tr>
+ <tr><td>/api/properties/{id}</td><td>GET</td><td>Existing ID returns property details</td><td>Unknown ID returns not found</td><td>Property record matches displayed details</td></tr>
+ <tr><td>/api/bookings</td><td>POST</td><td>Valid payload creates booking request</td><td>Missing guest data is rejected</td><td>Booking and user references are linked</td></tr>
+ <tr><td>/api/users/me</td><td>GET / PATCH</td><td>Authenticated user reads/updates own profile</td><td>Unauthenticated call is rejected</td><td>Only permitted fields are updated</td></tr>
+ </tbody></table></div></div>
+ <div class="chapter-grid" style="margin-top:15px">
+  <div class="chapter-card"><h3>Database integrity checks</h3><ul><li>Booking records reference an existing user and property.</li><li>Dates and guest counts are stored in the expected format and range.</li><li>Price components and final totals reconcile according to defined rules.</li><li>Profile updates persist and do not overwrite unrelated fields.</li><li>Failed transactions do not leave incomplete booking records.</li></ul></div>
+  <div class="chapter-card"><h3>Sample data management</h3><ul><li>Create separate accounts for guest, registered user, and restricted roles.</li><li>Prepare properties with available, unavailable, and edge-case inventory.</li><li>Use synthetic contact details and non-production records.</li><li>Reset data between repeatable test runs where needed.</li><li>Mask credentials and remove sensitive data from exported logs.</li></ul></div>
+ </div>
+</section>
+
+<section class="section" id="nonfunctional">
+ <div class="section-head"><div><span class="page-label">ADDED CHAPTER 05</span><h2>Security, performance & usability testing</h2><p>Non-functional quality checks that support a safe, responsive, and accessible experience.</p></div></div>
+ <div class="chapter-grid">
+  <div class="chapter-card"><h3>Security test checklist</h3><div class="checklist">
+   <div class="checkitem"><b>✓</b>Authentication required for protected pages</div><div class="checkitem"><b>✓</b>Role and ownership authorization checks</div>
+   <div class="checkitem"><b>✓</b>Input validation on client and server</div><div class="checkitem"><b>✓</b>Session expiry and logout behavior</div>
+   <div class="checkitem"><b>✓</b>Safe error messages without stack traces</div><div class="checkitem"><b>✓</b>Secrets excluded from URLs and logs</div>
+   <div class="checkitem"><b>✓</b>HTTPS enforced in deployed environments</div><div class="checkitem"><b>✓</b>Basic injection and script-input checks</div>
+  </div><p>These are planned checks, not a security certification or penetration-test result.</p></div>
+  <div class="chapter-card"><h3>Performance test approach</h3><ul><li><b>Baseline:</b> measure key page and API response times under light load.</li><li><b>Load:</b> observe behavior at an agreed expected concurrent-user level.</li><li><b>Stress:</b> increase load gradually to identify bottlenecks and failure behavior.</li><li><b>Endurance:</b> monitor stability over a longer test window.</li><li><b>Frontend:</b> review image loading, layout shifts, and unnecessary requests.</li></ul><p>Agree numeric response-time and concurrency targets with stakeholders before execution.</p></div>
+  <div class="chapter-card"><h3>Usability & accessibility</h3><ul><li>All interactive controls have understandable labels.</li><li>Keyboard users can navigate menus, forms, and dialogs.</li><li>Focus indicators remain visible.</li><li>Text and controls have sufficient contrast.</li><li>Form errors are announced and associated with relevant fields.</li><li>Images have meaningful alternative text where appropriate.</li><li>Content remains readable at zoom and smaller viewport widths.</li></ul></div>
+  <div class="chapter-card"><h3>Compatibility matrix</h3><div class="table-wrap"><table><thead><tr><th>Platform</th><th>Coverage target</th><th>Key checks</th></tr></thead><tbody><tr><td>Windows desktop</td><td>Chrome / Firefox / Edge</td><td>Layout, forms, navigation</td></tr><tr><td>macOS desktop</td><td>Safari / Chrome</td><td>Rendering, date controls</td></tr><tr><td>Android mobile</td><td>Chrome</td><td>Touch, viewport, scrolling</td></tr><tr><td>iOS mobile</td><td>Safari</td><td>Responsive layout, input behavior</td></tr></tbody></table></div></div>
+ </div>
+ <div class="callout">Targets and platform coverage must be finalized against the actual product support policy. The matrix above is a proposed test plan, not evidence of completed compatibility testing.</div>
+</section>
+
+<section class="section" id="release">
+ <div class="section-head"><div><span class="page-label">ADDED CHAPTER 06</span><h2>Release readiness, risks & final recommendation</h2><p>Defect governance, delivery checkpoints, risk response, and project closure report.</p></div></div>
+ <div class="chapter-grid">
+  <div class="chapter-card"><h3>Defect severity guidelines</h3><ul><li><b>Critical:</b> core booking unavailable, data exposure, or severe data corruption.</li><li><b>Major:</b> important workflow fails with no reasonable workaround.</li><li><b>Minor:</b> limited feature issue with a practical workaround.</li><li><b>Trivial:</b> cosmetic issue with no meaningful workflow impact.</li></ul></div>
+  <div class="chapter-card"><h3>Release go / no-go checklist</h3><div class="checklist">
+   <div class="checkitem">Critical user journeys tested</div><div class="checkitem">No open blocker defects</div>
+   <div class="checkitem">Major defects reviewed and accepted</div><div class="checkitem">Regression suite completed</div>
+   <div class="checkitem">Security and access checks reviewed</div><div class="checkitem">Backup / rollback approach documented</div>
+   <div class="checkitem">Known issues communicated</div><div class="checkitem">Stakeholder approval recorded</div>
+  </div></div>
+ </div>
+ <div class="card" style="margin-top:15px"><h3 class="panel-title">Project risk register</h3><div class="table-wrap"><table><thead><tr><th>Risk ID</th><th>Risk description</th><th>Impact</th><th>Mitigation / response</th><th>Owner role</th></tr></thead><tbody>
+ <tr><td>R-01</td><td>Unstable test environment interrupts execution</td><td>High</td><td>Maintain environment checklist and report outages early</td><td>QA / DevOps</td></tr>
+ <tr><td>R-02</td><td>Incomplete requirements create coverage gaps</td><td>High</td><td>Review acceptance criteria and maintain traceability</td><td>Business analyst</td></tr>
+ <tr><td>R-03</td><td>Late fixes introduce regressions</td><td>High</td><td>Run targeted and critical-path regression after fixes</td><td>QA lead</td></tr>
+ <tr><td>R-04</td><td>Unrepresentative test data hides edge cases</td><td>Medium</td><td>Prepare boundary, unavailable, and invalid data sets</td><td>QA engineer</td></tr>
+ <tr><td>R-05</td><td>Third-party service is unavailable</td><td>Medium</td><td>Use mocks where appropriate and document dependency behavior</td><td>Development</td></tr>
+ </tbody></table></div></div>
+ <div class="chapter-grid" style="margin-top:15px">
+  <div class="chapter-card"><h3>Recommended deliverables</h3><ul><li>Approved test plan and requirement traceability matrix.</li><li>Reviewed test scenarios and detailed test cases.</li><li>Execution report with pass/fail/blocked evidence.</li><li>Defect log with severity, reproduction steps, and retest status.</li><li>Environment and test-data documentation.</li><li>Final QA summary with open risks and release recommendation.</li></ul></div>
+  <div class="chapter-card"><h3>Conclusion</h3><p>This expanded project dashboard provides a structured view of the Wanderlust sample QA lifecycle, from requirement analysis and test design to execution, defect management, non-functional testing, and release readiness.</p><p><b>Final recommendation:</b> treat the project as ready for stakeholder review once the illustrative data is replaced with actual evidence, all high-priority scenarios are executed, and remaining risks are formally accepted.</p><div class="callout-blue">Important: all added scenarios, targets, risk entries, and status examples are proposed project documentation. They are not verified results from a live Wanderlust application.</div></div>
+ </div>
+</section>
+
+
+<section class="section" id="automation">
+ <div class="section-head"><div><span class="page-label">ADDED CHAPTER 07</span><h2>Test automation roadmap</h2><p>Proposed automation layers, framework structure, execution triggers, and maintenance practices.</p></div></div>
+ <div class="kpi-row">
+  <div class="kpi"><b>01</b><span>Framework setup</span></div><div class="kpi"><b>02</b><span>Smoke automation</span></div><div class="kpi"><b>03</b><span>Regression suite</span></div><div class="kpi"><b>04</b><span>CI integration</span></div>
+ </div>
+ <div class="chapter-grid" style="margin-top:15px">
+  <div class="chapter-card"><h3>Suggested automation scope</h3><ul><li>Login and logout happy paths.</li><li>Search form validation and filter behavior.</li><li>Property details navigation and key content checks.</li><li>Booking form required-field validation.</li><li>Critical booking confirmation and history workflows.</li><li>High-value regression scenarios that are stable and repeatable.</li></ul></div>
+  <div class="chapter-card"><h3>Framework design</h3><ul><li>Page Object Model to separate page actions from test logic.</li><li>Reusable fixtures for login, test users, and property data.</li><li>Environment-based configuration for URLs and test settings.</li><li>Centralized assertions and meaningful failure messages.</li><li>Screenshot, trace, and log capture on failure.</li><li>Independent tests that can run reliably in parallel.</li></ul></div>
+  <div class="chapter-card"><h3>Execution strategy</h3><p><b>Pull request:</b> run a fast smoke subset to detect immediate breakage.</p><p><b>Nightly:</b> run broader functional regression and publish a report.</p><p><b>Release candidate:</b> run critical end-to-end flows across the agreed browser matrix.</p><p><b>On failure:</b> preserve traces and artifacts, classify flaky tests, and create actionable defect records.</p></div>
+  <div class="chapter-card"><h3>Automation governance</h3><ul><li>Review test scripts with the same care as application code.</li><li>Avoid hard-coded waits; use condition-based synchronization.</li><li>Keep test data isolated and clean up created records.</li><li>Track flaky tests and assign an owner for stabilization.</li><li>Review automation value periodically; remove obsolete tests.</li></ul></div>
+ </div>
+ <div class="card" style="margin-top:15px"><h3 class="panel-title">Illustrative automation implementation phases</h3><div class="timeline">
+  <div class="step"><div class="stepnum">1</div><b>Foundation</b><p>Choose framework, repository structure, and configuration.</p></div>
+  <div class="step"><div class="stepnum">2</div><b>Core flows</b><p>Automate stable authentication and search journeys.</p></div>
+  <div class="step"><div class="stepnum">3</div><b>Regression</b><p>Add booking and profile scenarios with test data.</p></div>
+  <div class="step"><div class="stepnum">4</div><b>Pipeline</b><p>Connect test runs to CI and store execution artifacts.</p></div>
+  <div class="step"><div class="stepnum">5</div><b>Improve</b><p>Monitor reliability, coverage, and maintenance effort.</p></div>
+ </div></div>
+</section>
+
+<section class="section" id="sprint">
+ <div class="section-head"><div><span class="page-label">ADDED CHAPTER 08</span><h2>Sprint-wise test plan & resource allocation</h2><p>A sample delivery schedule for organizing QA work across development iterations.</p></div></div>
+ <div class="card"><h3 class="panel-title">Illustrative four-sprint QA schedule</h3><div class="table-wrap"><table><thead><tr><th>Sprint</th><th>Primary focus</th><th>QA activities</th><th>Deliverables</th><th>Exit checkpoint</th></tr></thead><tbody>
+ <tr><td><b>Sprint 1</b></td><td>Authentication & profile</td><td>Requirement review, test design, registration/login checks, validation tests</td><td>Test cases, initial defect log</td><td>Critical authentication scenarios reviewed</td></tr>
+ <tr><td><b>Sprint 2</b></td><td>Search & property details</td><td>Search combinations, filters, listing data, responsive checks</td><td>Execution report, UI findings</td><td>Search and property journey stable</td></tr>
+ <tr><td><b>Sprint 3</b></td><td>Booking workflow</td><td>Booking validation, API integration, data checks, negative scenarios</td><td>Booking test report, defect retest</td><td>Booking critical path passes agreed checks</td></tr>
+ <tr><td><b>Sprint 4</b></td><td>Hardening & release</td><td>Regression, compatibility, non-functional checks, UAT support</td><td>Final QA summary, known issues</td><td>Release risks reviewed and accepted</td></tr>
+ </tbody></table></div><p class="muted small">Sprint duration and scope are illustrative and should be adapted to the actual development cadence.</p></div>
+ <div class="chapter-grid" style="margin-top:15px">
+  <div class="chapter-card"><h3>Suggested team responsibilities</h3><ul><li><b>QA lead:</b> planning, prioritization, status reporting, risk escalation.</li><li><b>Manual QA:</b> scenario design, exploratory checks, evidence, defect reporting.</li><li><b>Automation QA:</b> framework, automated regression, CI execution, test stability.</li><li><b>Developer:</b> unit/integration checks, fixes, technical investigation.</li><li><b>Product owner:</b> requirement clarification and acceptance decisions.</li></ul></div>
+  <div class="chapter-card"><h3>Communication rhythm</h3><ul><li>Daily: execution progress, blockers, and environment health.</li><li>During sprint: defect triage with severity and business impact.</li><li>Before release: regression summary and open-risk review.</li><li>After release: production feedback and lessons learned.</li><li>Project closure: archive test evidence and update documentation.</li></ul></div>
+ </div>
+</section>
+
+<section class="section" id="metrics">
+ <div class="section-head"><div><span class="page-label">ADDED CHAPTER 09</span><h2>QA metrics, reporting & continuous improvement</h2><p>Suggested indicators for understanding test progress, product risk, and quality trends.</p></div></div>
+ <div class="kpi-row">
+  <div class="kpi"><b>Execution %</b><span>Executed cases ÷ planned cases</span></div>
+  <div class="kpi"><b>Pass %</b><span>Passed cases ÷ executed cases</span></div>
+  <div class="kpi"><b>Defect age</b><span>Time a defect remains unresolved</span></div>
+  <div class="kpi"><b>Reopen rate</b><span>Reopened defects ÷ resolved defects</span></div>
+ </div>
+ <div class="chapter-grid" style="margin-top:15px">
+  <div class="chapter-card"><h3>Execution health</h3><p>Track planned, executed, passed, failed, blocked, and not-run cases. Report progress by module and priority rather than relying only on one overall percentage.</p><ul><li>Highlight untested critical requirements.</li><li>Separate blocked tests from failed tests.</li><li>Show trends between builds or sprints.</li></ul></div>
+  <div class="chapter-card"><h3>Defect health</h3><p>Use severity, age, reopen rate, and defect leakage to understand risk and fix quality.</p><ul><li>Review critical and major defects daily during release windows.</li><li>Identify recurring defect categories.</li><li>Track time from discovery to verified fix.</li></ul></div>
+  <div class="chapter-card"><h3>Coverage health</h3><p>Map requirements to scenarios and execution evidence. A large test count alone does not guarantee meaningful coverage.</p><ul><li>Measure requirement coverage.</li><li>Measure critical-path coverage.</li><li>Identify requirements without test evidence.</li></ul></div>
+  <div class="chapter-card"><h3>Continuous improvement</h3><ul><li>Run a short retrospective after each testing cycle.</li><li>Identify unstable environments and recurring setup delays.</li><li>Improve unclear test cases and missing acceptance criteria.</li><li>Automate repetitive, stable, high-value checks.</li><li>Review escaped defects to improve prevention and coverage.</li></ul></div>
+ </div>
+ <div class="card" style="margin-top:15px"><h3 class="panel-title">Sample QA status report template</h3><div class="table-wrap"><table><thead><tr><th>Reporting field</th><th>What to record</th><th>Why it matters</th></tr></thead><tbody>
+ <tr><td>Build / environment</td><td>Build ID, test URL, browser, deployment date</td><td>Reproducibility and traceability</td></tr>
+ <tr><td>Execution summary</td><td>Planned, executed, passed, failed, blocked, not run</td><td>Testing progress and gaps</td></tr>
+ <tr><td>Defect summary</td><td>Open defects grouped by severity and age</td><td>Release risk visibility</td></tr>
+ <tr><td>Coverage summary</td><td>Requirements and critical flows with test evidence</td><td>Confidence in tested scope</td></tr>
+ <tr><td>Known limitations</td><td>Untested areas, external dependencies, accepted issues</td><td>Transparent decision-making</td></tr>
+ <tr><td>Recommendation</td><td>Go / conditional go / no-go with rationale</td><td>Clear stakeholder decision</td></tr>
+ </tbody></table></div></div>
+ <div class="callout-blue">Reporting principle: metrics are indicators, not quality by themselves. Interpret them with risk, coverage, test depth, and product context. Populate this template with verified project data before formal submission.</div>
+</section>
+
+<div class="footer">Wanderlust QA Project Report · 9 additional chapters · Color edition · Illustrative sample data</div>
+</main></div>
+<script>
+const cases=[
+["TC-001","Authentication","Register with valid details","High","Passed"],["TC-002","Authentication","Reject invalid email format","High","Failed"],["TC-003","Authentication","Login with correct credentials","High","Passed"],["TC-004","Authentication","Show error for wrong password","High","Passed"],["TC-005","Search & Filters","Search stays by destination","High","Passed"],["TC-006","Search & Filters","Filter by guest capacity","Medium","Pending"],["TC-007","Search & Filters","Validate check-in before check-out","High","Failed"],["TC-008","Property Details","Open property detail page","High","Passed"],["TC-009","Property Details","Display amenities and pricing","Medium","Pending"],["TC-010","Booking","Submit booking with valid details","High","Blocked"],["TC-011","Booking","Prevent booking with missing fields","High","Passed"],["TC-012","Booking","Show booking confirmation","High","Pending"],["TC-013","Profile","Update profile information","Medium","Passed"],["TC-014","Profile","View booking history","Medium","Blocked"],["TC-015","Booking","Handle unavailable property","High","Failed"],["TC-016","Search & Filters","Keep selected filters after navigation","Low","Pending"],["TC-017","Property Details","Load property images","Medium","Passed"],["TC-018","Authentication","Logout and clear session","Medium","Passed"],["TC-019","Booking","Verify price summary before confirm","High","Failed"],["TC-020","Profile","Reject unsupported profile input","Low","Passed"]
+];
+const tbody=document.querySelector("#caseTable tbody"), search=document.querySelector("#search"), mf=document.querySelector("#moduleFilter"), sf=document.querySelector("#statusFilter");
+function render(){const q=search.value.toLowerCase();const rows=cases.filter(r=>(!q||r.join(" ").toLowerCase().includes(q))&&(!mf.value||r[1]===mf.value)&&(!sf.value||r[4]===sf.value));tbody.innerHTML=rows.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td><span class="status ${r[4].toLowerCase()}">${r[4]}</span></td></tr>`).join("");document.querySelector("#caseCount").textContent=`Showing ${rows.length} of ${cases.length} visible sample records (500 total illustrative cases represented in summary).`}
+[search,mf,sf].forEach(el=>el.addEventListener("input",render));render();
+document.querySelector("#exportBtn").addEventListener("click",()=>{const rows=[["Case ID","Module","Scenario","Priority","Sample status"],...cases.filter(r=>(!search.value||r.join(" ").toLowerCase().includes(search.value.toLowerCase()))&&(!mf.value||r[1]===mf.value)&&(!sf.value||r[4]===sf.value))];const csv=rows.map(r=>r.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(",")).join("\n");const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download="wanderlust-sample-test-cases.csv";a.click();URL.revokeObjectURL(a.href);});
+document.querySelectorAll(".nav a").forEach(a=>a.addEventListener("click",()=>{document.querySelectorAll(".nav a").forEach(x=>x.classList.remove("active"));a.classList.add("active")}));
+</script>
+</body></html>
